@@ -6,11 +6,13 @@
 
 | If you're hiring for… | Start here | What to look for |
 |---|---|---|
-| AI evaluation or developer tools | **AgentForge** | Six known-good fixture solutions passed and six deliberately broken baselines failed. The installed read-only report API passed 14 loopback checks; separate Docker evaluator acceptance was not repeated for this candidate. |
-| Backend or AI infrastructure | **InferMesh** | A cancellation does not release quota before backend work is done. 192 core/HTTP/tracing checks and an installed-wheel HTTP/SSE smoke passed; the latter uses a mock model. |
-| Compilers or ML systems | **TensorForge** | Generated C++ matched the reference across 173 graphs and 46,885 numerical comparisons. The December CPU candidate passed 34 suites in both Release and ASan/UBSan; GPU work was not rerun in that check. |
-| Reliability or systems programming | **NanoExchange** | A recovered order book must preserve responses to client retries, not just prices and quantities. A separate CMake consumer installed the library and reopened its write-ahead log; the static Linux Release build passed 29 suites, including 1,852 injected POSIX fault scenarios. This is not a real trading service or a power-loss certification. |
+| AI evaluation or developer tools | **AgentForge** | Real Docker calibration: six known-good fixtures passed, six deliberately broken baselines were rejected, and four deadline checks passed. Three Python configurations each passed 254 tests. The earlier installed report API passed 14 loopback checks. Full hostile-code isolation is not certified. |
+| Backend or AI infrastructure | **InferMesh** | A cancellation does not release quota before backend work is done. All six Linux/macOS Python matrix jobs passed; 124 core tests verified on Linux. Earlier separate December checks covered 192 core/HTTP/tracing tests and installed-wheel HTTP/SSE against a mock backend. |
+| Compilers or ML systems | **TensorForge** | Generated C++ matched the reference across 173 graphs and 46,885 numerical comparisons. The December CPU candidate passed 35/35 suites each on Linux Release, macOS Release and Linux ASan/UBSan, including a relocated CMake consumer. GPU work was not rerun. |
+| Reliability or systems programming | **NanoExchange** | A recovered order book must preserve responses to client retries, not just prices and quantities. A separate CMake consumer installed the library and reopened its write-ahead log; Linux Release and ASan/UBSan passed 29/29 suites; macOS Release passed 28/28. The installed-package consumer and WAL recovery tests passed. This is not a real trading service or a power-loss certification. |
 
-These are portfolio systems, not hosted products. The demo recording is an earlier, separately scoped capture. Recent counts refer to local December 2026 checks; they are not deployment or traffic metrics. Implementation source is private.
+**Verification updated 25 December 2026:** the five private-repository PR workflows passed all 19 jobs. The tested implementation was merged; the evidence is scoped to the named tests and systems. Earlier local tests and walkthrough recordings are identified separately rather than presented as current production metrics.
+
+These are portfolio systems, not hosted products. Implementation source remains private; the public walkthrough and recorded demo are available without signing in.
 
 [Leonardo's GitHub profile](https://github.com/lEoNardoToP)
