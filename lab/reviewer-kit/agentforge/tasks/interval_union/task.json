@@ -1,0 +1,6 @@
+{
+  "id": "interval_union",
+  "category": "debugging",
+  "version": 1,
+  "timeout_seconds": 15
+}

@@ -13,6 +13,9 @@
 
 **Verification updated 25 December 2026:** the five private-repository PR workflows passed all 19 jobs. The tested implementation was merged; the evidence is scoped to the named tests and systems. Earlier local tests and walkthrough recordings are identified separately rather than presented as current production metrics.
 
-These are portfolio systems, not hosted products. Implementation source remains private; the public walkthrough and recorded demo are intended for review without signing in. Contact Leonardo for implementation access or a live run; the public recording is not a distributable installation.
+These are portfolio systems, not hosted products. The full implementation repository remains private; the public walkthrough, recorded demo, and [runnable reviewer kit](lab/reviewer-kit/) are intended for review without signing in. Contact Leonardo for full implementation access or a live run. The public kit contains scoped extracts, not the full products.
 
 [Leonardo's GitHub profile](https://github.com/lEoNardoToP)
+
+
+**26 December 2026 — public reproducibility:** [reviewer kit](lab/reviewer-kit/) includes actual source extracts, original tests, license, manifest and a one-command runner. All four passed independently on Linux (GCC 14.2.0, Python 3.12.16): TensorForge 120 seeded DAGs; InferMesh 10 tests; NanoExchange 4,000 independently checked operations; AgentForge oracle 7/7 and intentionally broken baseline 2/7. This does not extend the earlier private-suite claims.

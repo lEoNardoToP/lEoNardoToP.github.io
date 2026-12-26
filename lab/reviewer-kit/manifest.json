@@ -1,0 +1,213 @@
+{
+  "source_revision": "a276840978fb1d273a52287a52c85710eac8489f",
+  "files": [
+    {
+      "path": "LICENSE",
+      "source": "LICENSE",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "NOTICE",
+      "source": "NOTICE",
+      "git_blob": "a613cb5ad896785cf29689f56c1fdb30be36f41c",
+      "sha256": "5e2c2d3cd35b97c612921f108599732217e6a0c33745335668fa791c4203a209"
+    },
+    {
+      "path": "agentforge/tasks/interval_union/baseline/candidate.py",
+      "source": "projects/agentforge/tasks/interval_union/baseline/candidate.py",
+      "git_blob": "fb3c36b93780a75a735cab629b2a2d24264ef536",
+      "sha256": "4a47da62d3caec6e275d03b08fef3f74025297df7301dfcefd965bd7ecebd1a9"
+    },
+    {
+      "path": "agentforge/tasks/interval_union/oracle/candidate.py",
+      "source": "projects/agentforge/tasks/interval_union/oracle/candidate.py",
+      "git_blob": "7a2ac45a836fc115bfb5aca6430e2456e7f52857",
+      "sha256": "8d5d4beba933f471f89ae2d89cea701a045af8b100a06cb54e855f029d6f544e"
+    },
+    {
+      "path": "agentforge/tasks/interval_union/task.json",
+      "source": "projects/agentforge/tasks/interval_union/task.json",
+      "git_blob": "5912255c9e5f16e0beddbcebde0d38118b348bec",
+      "sha256": "a229e87f7771f2a4422bad82d4a02e20ba952d14904811a7aa0e12e8a2f9a222"
+    },
+    {
+      "path": "agentforge/tasks/interval_union/verify.py",
+      "source": "projects/agentforge/tasks/interval_union/verify.py",
+      "git_blob": "4be8892480ef87cb7983ff77e06fa153b943eddb",
+      "sha256": "bffbf9a222f8a3e1585438fb9e2a29216ce1d0a47c781019aba87339304479d0"
+    },
+    {
+      "path": "infermesh/src/infermesh/__init__.py",
+      "source": "reviewer-kit glue; new file",
+      "sha256": "60af7c334db4619c6d28b54a0434ed8d643017e0ac01bfdc58af197cbf4436ec"
+    },
+    {
+      "path": "infermesh/src/infermesh/child_tracing.py",
+      "source": "projects/infermesh/src/infermesh/child_tracing.py",
+      "git_blob": "39b731ccee44c21e30e9013c6fda28afd0406e1b",
+      "sha256": "dda77d1a3c9490679688d2e9ffc1e6cf042e63b42628c5f0da4e3e50e9457cbc"
+    },
+    {
+      "path": "infermesh/src/infermesh/demo.py",
+      "source": "projects/infermesh/src/infermesh/demo.py",
+      "git_blob": "12ff9a058422b29d9d055996d6ce8acfd76bf262",
+      "sha256": "5770bfe32d7557f8ed170ce02961e728b8c76fc4f5dcae981de0f81a098cbec4"
+    },
+    {
+      "path": "infermesh/src/infermesh/runtime.py",
+      "source": "projects/infermesh/src/infermesh/runtime.py",
+      "git_blob": "400a9626b9fb7d347fbea50c83a76b8cbe3877d6",
+      "sha256": "51b8fdc874b96e9e82f2985bfbe2c2750cc070367a2fc53fb84aa01be485bf44"
+    },
+    {
+      "path": "infermesh/src/infermesh/tracing.py",
+      "source": "projects/infermesh/src/infermesh/tracing.py",
+      "git_blob": "8a888806d25c524e8e945edb8f7cbef1c5f74644",
+      "sha256": "5694159682111c834db960aa9b5964a48c03df263e11b0e3d279f79b222692ed"
+    },
+    {
+      "path": "infermesh/tests/test_runtime.py",
+      "source": "projects/infermesh/tests/test_runtime.py",
+      "git_blob": "c127358c29fd7eb70b6573f75aba33b5f323e1c6",
+      "sha256": "90580db6df25dcd08be57a39b17546802699d98d192cfee0c0a7f867da3d14c6"
+    },
+    {
+      "path": "nanoexchange/examples/demo.cpp",
+      "source": "projects/nanoexchange/examples/demo.cpp",
+      "git_blob": "3a0d118b0340400695688e5c7921fd370cb63213",
+      "sha256": "e9dda2fa656808fbf8ce625f6557dd4db7f6bad18f948b3e1d2eff591d14570d"
+    },
+    {
+      "path": "nanoexchange/include/nanoexchange/order_book.hpp",
+      "source": "projects/nanoexchange/include/nanoexchange/order_book.hpp",
+      "git_blob": "1b70cf87ffdd68b9081132fd083748ab5ab968ab",
+      "sha256": "7d22e7339c65f0e1cb6d31915923a99ea3ac8e00b5270158afdb9f90f33e3bd7"
+    },
+    {
+      "path": "nanoexchange/src/order_book.cpp",
+      "source": "projects/nanoexchange/src/order_book.cpp",
+      "git_blob": "7fb0786b5702d4ba7ca4da73f2f04ed66470ca99",
+      "sha256": "e1edd29310391fd168b574e09e9daf171dff2b80b6b6d5736ef3cf3b9748bf36"
+    },
+    {
+      "path": "nanoexchange/tests/test_index.cpp",
+      "source": "projects/nanoexchange/tests/test_index.cpp",
+      "git_blob": "af39fcdc31ac6f7d7a4e5f3f986d7bde5c923c08",
+      "sha256": "2fad896a0148156af668e74f577ace298fcf8447fd1efbe62193fc7a3c40bbcc"
+    },
+    {
+      "path": "nanoexchange/tests/test_order_book.cpp",
+      "source": "projects/nanoexchange/tests/test_order_book.cpp",
+      "git_blob": "006b226be9946e1be81406a63f426938bf8727c8",
+      "sha256": "569c9b88d040d81d246249d9ae62be0d1e1da90592bf566fae5f814d54a9193d"
+    },
+    {
+      "path": "tensorforge/examples/compiler_demo.cpp",
+      "source": "projects/tensorforge/examples/compiler_demo.cpp",
+      "git_blob": "38bc636652f3c681d12e731a18c70e9a4af19346",
+      "sha256": "cd60b5a1bdc947074172d024f42f64b2a7944e07d150f527e91c4170ca63f386"
+    },
+    {
+      "path": "tensorforge/examples/quickstart.cpp",
+      "source": "projects/tensorforge/examples/quickstart.cpp",
+      "git_blob": "651d65c81f27fe70a4d29faf7f5ac96abbb587f2",
+      "sha256": "e49d915e5f55ba4883b5a4713b414c0714af4c3a38a5645dab3d4e8889b63c76"
+    },
+    {
+      "path": "tensorforge/include/tensorforge/compiler.hpp",
+      "source": "projects/tensorforge/include/tensorforge/compiler.hpp",
+      "git_blob": "1004a4c3a1ad4470eb3c852bc19ce9183c0c28e3",
+      "sha256": "ea1aa3996297c2ede1fa7a4b9968e2d921a246644462e24a9aa0b3254e828885"
+    },
+    {
+      "path": "tensorforge/include/tensorforge/ir.hpp",
+      "source": "projects/tensorforge/include/tensorforge/ir.hpp",
+      "git_blob": "819fba3c93f40da1a600fbf78cd485d8a0efa4d3",
+      "sha256": "b4fe44d70f409872136c75e3665003b75bef41f6f37858318f3a95ddc4f73d16"
+    },
+    {
+      "path": "tensorforge/include/tensorforge/ops.hpp",
+      "source": "projects/tensorforge/include/tensorforge/ops.hpp",
+      "git_blob": "8725099c292bb15865400969a56727d9495f9e0d",
+      "sha256": "d5199a85b5ef9e04486fde602466618019a35e0a9970eb34943ef768be1f5702"
+    },
+    {
+      "path": "tensorforge/include/tensorforge/registry.hpp",
+      "source": "projects/tensorforge/include/tensorforge/registry.hpp",
+      "git_blob": "dc540205c17e43004fd00e8727eca216c4e2cba4",
+      "sha256": "3069df6ee302f6dcddc80ce8d2dbf188d86e01c7199f70a39b7560ac06486c9f"
+    },
+    {
+      "path": "tensorforge/include/tensorforge/tensor.hpp",
+      "source": "projects/tensorforge/include/tensorforge/tensor.hpp",
+      "git_blob": "9fa01f1cc30f79fc055e1a2d87d1541510e24732",
+      "sha256": "3d0ecedc27eb79d25968da886e2d9176fda2f40a9723dc2515a05ead3a677e2d"
+    },
+    {
+      "path": "tensorforge/src/compiler.cpp",
+      "source": "projects/tensorforge/src/compiler.cpp",
+      "git_blob": "4af1378e4c3a3dd4169bb78d8ddd7199c91f4fb6",
+      "sha256": "3f523d5663c3fb9b6ab08d4683427d5d7fbd0c6e79d4a7cdba72338748b1f0d7"
+    },
+    {
+      "path": "tensorforge/src/extended_ops.cpp",
+      "source": "projects/tensorforge/src/extended_ops.cpp",
+      "git_blob": "7be5396428777fa3a12c5409291ce04175a2d5c1",
+      "sha256": "647ce18c9f9640d4b80c3912f1f308547906ea0a6596852ad64f32978e7e1cd2"
+    },
+    {
+      "path": "tensorforge/src/gradient_ops.cpp",
+      "source": "projects/tensorforge/src/gradient_ops.cpp",
+      "git_blob": "f798eb5ad6377a173026ff967f57f3dea1d4e680",
+      "sha256": "afbc2ebd9c988930033917d19e3ac10c0a6d54d4531adebf638226d5a496d20b"
+    },
+    {
+      "path": "tensorforge/src/ir.cpp",
+      "source": "projects/tensorforge/src/ir.cpp",
+      "git_blob": "eaa090f993d4bceb38e0d40d2c509bec4d958cfe",
+      "sha256": "44feaf7feb6194b887bb937ebb35dcf659364c7aa9e45bf1112fb8a39aaf9797"
+    },
+    {
+      "path": "tensorforge/src/ops.cpp",
+      "source": "projects/tensorforge/src/ops.cpp",
+      "git_blob": "7429c04ce72c1178100f6aeb76c5bdae297a1a29",
+      "sha256": "8facbed186cd4de0b2298d593de866eca544d0af3b8202f8c2d2d189a3fc19f8"
+    },
+    {
+      "path": "tensorforge/src/registry.cpp",
+      "source": "projects/tensorforge/src/registry.cpp",
+      "git_blob": "52c8bffd6e6051b39881c86f2845fa217b813501",
+      "sha256": "fa822533ae44bcf92d265a76311ab2e5e2a4762d92853af1a42348cc9ba10392"
+    },
+    {
+      "path": "tensorforge/src/serialization.cpp",
+      "source": "projects/tensorforge/src/serialization.cpp",
+      "git_blob": "659b1610228c4c90c579aa3d7f1bbe1dc7fda99f",
+      "sha256": "cf02b3fac01aa7f75ff8c1a61404bbe6462d4664372c9370d9e4a9f16f1162e1"
+    },
+    {
+      "path": "tensorforge/src/tensor.cpp",
+      "source": "projects/tensorforge/src/tensor.cpp",
+      "git_blob": "6c6088ad31fe5d0ba3a5474c927a7ad97ab506ed",
+      "sha256": "5a4afe7b7de0709f53a521d43e5f7e745ccc4518d894851c4df86cd63a5877c5"
+    },
+    {
+      "path": "tensorforge/tests/test_compiler.cpp",
+      "source": "projects/tensorforge/tests/test_compiler.cpp",
+      "git_blob": "51ac33398418e4228d34f0d1e0b15264dd0da94c",
+      "sha256": "06dd9f841ab1c398b9bfef607cb27e16a824ea75058b80d5de699f9b78f153ed"
+    },
+    {
+      "path": "tensorforge/tests/test_tensorforge.cpp",
+      "source": "projects/tensorforge/tests/test_tensorforge.cpp",
+      "git_blob": "549240f17c90e1420f579fa2799d87b05f2ae930",
+      "sha256": "76c260a8a14eb52cc2d4ae0958ad18b09de6e6908df986f0af3405f9c8faf837"
+    },
+    {
+      "path": "verify.py",
+      "source": "reviewer-kit glue; new file",
+      "sha256": "7d0a32802954e024f8e961f97a5e8ba842765570d4d9da04b56cb00a38bcb297"
+    }
+  ]
+}
