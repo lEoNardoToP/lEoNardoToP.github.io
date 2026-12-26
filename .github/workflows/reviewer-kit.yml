@@ -17,14 +17,14 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python3 --version && c++ --version
       - run: python3 lab/reviewer-kit/verify.py
   responsive-portfolio:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Install browser test dependency
         run: |
           npm install --prefix "$RUNNER_TEMP/lab-browser" --no-save --ignore-scripts playwright@1.51.1
